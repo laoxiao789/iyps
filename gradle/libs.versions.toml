@@ -1,0 +1,58 @@
+#
+#     Copyright (C) 2022-present StellarSand
+#
+#     This program is free software: you can redistribute it and/or modify
+#     it under the terms of the GNU General Public License as published by
+#     the Free Software Foundation, either version 3 of the License, or
+#     (at your option) any later version.
+#
+#     This program is distributed in the hope that it will be useful,
+#     but WITHOUT ANY WARRANTY; without even the implied warranty of
+#     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+#     GNU General Public License for more details.
+#
+#     You should have received a copy of the GNU General Public License
+#     along with this program.  If not, see <https://www.gnu.org/licenses/>.
+#
+
+[versions]
+androidGradle = "9.3.1"
+kotlinGradle = "2.4.10" # https://github.com/JetBrains/kotlin/releases/latest (latest version is not auto detected)
+appcompat = "1.7.1"
+coreKtx = "1.19.0"
+splashscreen = "1.2.0"
+material3 = "1.14.0"
+koin = "4.1.1" # v4.2.0 & above causes issues with backstack
+navigationKtx = "2.9.8"
+zxcvbn4j = "1.8.2" # Don't update to 1.9.0
+# with 1.9.0, time to crack calculations are wrong, sometimes giving 0 months/years
+# ex: try with the passwords "hsdsjlll", "jdfhasfqwui1"
+paging3 = "3.5.0"
+workRuntime = "2.11.2"
+androidFastscrollKt = "v1.0.8"
+lottie = "6.7.1"
+biometric = "1.1.0"
+
+[libraries]
+androidx-appcompat = { module = "androidx.appcompat:appcompat", version.ref = "appcompat" }
+androidx-core-ktx = { module = "androidx.core:core-ktx", version.ref = "coreKtx" }
+androidx-core-splashscreen = { module = "androidx.core:core-splashscreen", version.ref = "splashscreen" }
+kotlin-gradle-plugin = { module = "org.jetbrains.kotlin:kotlin-gradle-plugin", version.ref = "kotlinGradle" }
+material3 = { module = "com.google.android.material:material", version.ref = "material3" }
+koin-android = { module = "io.insert-koin:koin-android", version.ref = "koin" }
+androidx-navigation-runtime-ktx = { module = "androidx.navigation:navigation-runtime-ktx", version.ref = "navigationKtx" }
+androidx-navigation-fragment-ktx = { module = "androidx.navigation:navigation-fragment-ktx", version.ref = "navigationKtx" }
+androidx-navigation-ui-ktx = { module = "androidx.navigation:navigation-ui-ktx", version.ref = "navigationKtx" }
+zxcvbn4j = { module = "com.nulab-inc:zxcvbn", version.ref = "zxcvbn4j" }
+paging3 = { module = "androidx.paging:paging-runtime-ktx", version.ref = "paging3" }
+androidx-work-runtime = { module = "androidx.work:work-runtime", version.ref = "workRuntime" }
+androidFastScrollKt = { module = "com.github.StellarSand:AndroidFastScroll-kt", version.ref = "androidFastscrollKt" }
+lottie = { module = "com.airbnb.android:lottie", version.ref = "lottie" }
+androidx-biometric = { module = "androidx.biometric:biometric", version.ref = "biometric" }
+
+[bundles]
+androidxCoreComponents = ["androidx-appcompat", "androidx-core-ktx", "androidx-core-splashscreen"]
+navigation = ["androidx-navigation-runtime-ktx", "androidx-navigation-fragment-ktx", "androidx-navigation-ui-ktx"]
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "androidGradle" }

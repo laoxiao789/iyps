@@ -1,0 +1,10 @@
+Una aplicación de seguridad de contraseñas que evalúa y clasifica la solidez de tu contraseña, calcula el tiempo de descifrado y proporciona advertencias útiles y sugerencias para contraseñas más seguras.
+
+Características:
+
+- Totalmente de código abierto
+- Material design 3 & Material You
+- Completamente offline
+- Soporta temas claros y oscuros
+- Sin anuncios
+- No recopila datos personales

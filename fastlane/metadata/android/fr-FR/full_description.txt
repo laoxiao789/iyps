@@ -1,0 +1,10 @@
+Une application qui évalue et note la robustesse de votre mot de passe, estime le temps de craquage et fournit des avertissements utiles et des suggestions pour des mots de passe plus forts.
+
+Caractéristiques:
+
+- Source entièrement ouverte
+- Material design 3 & Material You
+- Complètement hors ligne
+- Soutient le thème léger et sombre
+- Pas de pubs
+- Pas de collection de données personnelles

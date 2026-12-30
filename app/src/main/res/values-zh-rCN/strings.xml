@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+  ~     Copyright (C) 2022-present StellarSand
+  ~
+  ~     This program is free software: you can redistribute it and/or modify
+  ~     it under the terms of the GNU General Public License as published by
+  ~     the Free Software Foundation, either version 3 of the License, or
+  ~     (at your option) any later version.
+  ~
+  ~     This program is distributed in the hope that it will be useful,
+  ~     but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  ~     GNU General Public License for more details.
+  ~
+  ~     You should have received a copy of the GNU General Public License
+  ~     along with this program.  If not, see <https://www.gnu.org/licenses/>.
+  -->
+
+<resources>
+
+    <!--Bottom nav view-->
+    <string name="test">测试</string>
+    <string name="generate">生成</string>
+    <string name="password">密码</string>
+    <string name="passphrase">密码</string>
+    <string name="settings">设置</string>
+
+    <!--#########################################################################################-->
+
+    <!--Test fragment-->
+    <string name="test_your_password">测试密码</string>
+    <string name="copy">复制</string>
+    <string name="share">分享</string>
+    <string name="export">导出</string>
+    <string name="ten_b_guesses_per_sec">每秒 󠁅10 󠁅亿次猜测</string>
+    <string name="ten_k_guesses_per_sec">每秒 󠁅1 万次猜测</string>
+    <string name="ten_guesses_per_sec">每秒 󠁅10 次猜测</string>
+    <string name="hundred_guesses_per_hour">󠁅每小时 100 次猜测</string>
+    <string name="strength">强度</string>
+    <string name="worst">不堪一击</string>
+    <string name="weak">孱弱平庸</string>
+    <string name="medium">中规中矩</string>
+    <string name="strong">固若金汤</string>
+    <string name="excellent">无懈可击</string>
+    <string name="est_time_to_crack">预计破解时间</string>
+    <string name="less_than_sec">不到 󠁅1 秒</string>
+    <string name="second">秒</string>
+    <string name="seconds">秒钟</string>
+    <string name="minute">分钟</string>
+    <string name="minutes">分钟</string>
+    <string name="hour">小时</string>
+    <string name="hours">小时</string>
+    <string name="day">天</string>
+    <string name="days">天</string>
+    <string name="month">个月</string>
+    <string name="months">个月</string>
+    <string name="year">年</string>
+    <string name="years">年</string>
+    <string name="centuries">超过 1 百年</string>
+    <string name="warning">警告</string>
+    <string name="suggestions">建议</string>
+    <string name="est_guesses_to_crack">猜测次数（估计）</string>
+    <string name="order_of_magn">猜测次数的数量级（估计）</string>
+    <string name="entropy">熵</string>
+    <string name="bits">比特</string>
+    <string name="match_sequence">匹配序列</string>
+    <string name="pattern">\u2022 模式</string>
+    <string name="dict_name">\u2022 字典名称</string>
+    <string name="rank">\u2022 等级</string>
+    <string name="reversed">\u2022 是否反转</string>
+    <string name="substitutions">\u2022 替换</string>
+    <string name="base_token">\u2022 基本字元</string>
+    <string name="repeat_times">\u2022 重复 %1$s 次</string>
+    <string name="sequence_name">\u2022 序列名称</string>
+    <string name="sequence_size">\u2022 序列大小</string>
+    <string name="ascending">\u2022 是否递增</string>
+    <string name="separator">\u2022 分隔字符串</string>
+    <string name="graph">\u2022 键盘类型</string>
+    <string name="turns">\u2022 转弯</string>
+    <string name="shifted_times">\u2022 切换字母类型 %1$s 次</string>
+    <string name="regex_name">\u2022 正则表达式类型</string>
+    <string name="statistics">统计</string>
+    <string name="length">长度</string>
+    <string name="unique_chars">Unique characters</string>
+    <string name="uppercase">大写</string>
+    <string name="lowercase">小写</string>
+    <string name="numbers">数字</string>
+    <string name="special_char">特殊字符</string>
+    <string name="spaces">空格</string>
+
+    <!--#########################################################################################-->
+
+    <!--Multi password activity-->
+    <string name="back">返回</string>
+    <string name="view">查看</string>
+    <string name="sort">排序</string>
+
+    <!--#########################################################################################-->
+
+    <!--Generate fragments-->
+    <string name="generate_multiple">Generate multiple</string>
+
+    <!--Generate password fragment-->
+    <string name="details">详细信息</string>
+    <string name="regenerate">再次生成</string>
+    <string name="customize">自定义</string>
+    <string name="ext_chars">Extended characters</string>
+    <string name="avoid_amb_chars">避免使用模棱两可的字符</string>
+    <string name="include_spaces">包括空格</string>
+
+    <!--Generate passphrase fragment-->
+    <string name="words">单词数</string>
+    <string name="wordlist">Wordlist</string>
+    <string name="eff_long">EFF long</string>
+    <string name="eff_short_1">EFF short (memorable)</string>
+    <string name="eff_short_2">EFF short (typo-tolerant)</string>
+    <string name="capitalize">大写</string>
+
+    <!--#########################################################################################-->
+
+    <!--Passphrase details fragment-->
+    <string name="total">Total</string>
+    <string name="per_word">Per word</string>
+    <string name="avg_word_length">Average word length</string>
+    <string name="longest_word">Longest word</string>
+    <string name="longest_word_length">Longest word length</string>
+    <string name="shortest_word">Shortest word</string>
+    <string name="shortest_word_length">Shortest word length</string>
+    <!--#########################################################################################-->
+
+    <!--Settings fragment-->
+    <string name="app_version">版本</string>
+    <string name="appearance">外观</string>
+    <string name="theme">主题</string>
+    <string name="material_you">莫奈取色\n（需重启本应用）</string>
+    <string name="privacy">隐私权</string>
+    <string name="clear_copied_items_after">在以下时间后清除已复制的项目</string>
+    <string name="time_15_sec">15 秒</string>
+    <string name="time_30_sec">30 秒</string>
+    <string name="time_45_sec">45 秒</string>
+    <string name="time_1_min">1 分钟</string>
+    <string name="time_2_mins">2 分钟</string>
+    <string name="time_5_mins">5 分钟</string>
+    <string name="block_screenshots">阻止应用程序中的屏幕截图</string>
+    <string name="incognito_keyboard">启用密码键盘</string>
+    <string name="save_pwd_history">保存已复制的生成密码</string>
+    <string name="save_pwd_history_desc">本地加密保存并记录精确到秒的创建时间，查看时需通过指纹或锁屏验证。</string>
+    <string name="saved_passwords">已保存的密码历史</string>
+    <string name="history_col_password">密码</string>
+    <string name="history_col_created_at">创建时间</string>
+    <string name="history_col_actions">操作</string>
+    <string name="history_type_password">密码</string>
+    <string name="history_type_passphrase">口令短语</string>
+    <string name="history_record_count">共 %1$d 条记录</string>
+    <string name="history_locked_title">需要身份验证</string>
+    <string name="history_locked_desc">请验证指纹或锁屏密码以查看已保存的密码记录。</string>
+    <string name="unlock">解锁查看</string>
+    <string name="biometric_prompt_title">解锁已保存的密码</string>
+    <string name="biometric_prompt_subtitle">请验证身份以查看本地密码历史表</string>
+    <string name="biometric_auth_cancelled">已取消验证，点击“解锁查看”重试。</string>
+    <string name="biometric_not_available">此设备未设置指纹或锁屏密码，请先在系统设置中配置安全锁屏后再查看。</string>
+    <string name="history_empty_title">暂无保存记录</string>
+    <string name="history_empty_desc">请在设置中开启“保存已复制的生成密码”，此后复制的生成密码会连同创建时间显示在这里。</string>
+    <string name="history_empty_desc_enabled">你在生成器中创建并复制的密码，将会连同精确到秒的创建时间保存在这里。</string>
+    <string name="history_unreadable_warning">有 %1$d 条记录无法使用当前设备密钥解密。</string>
+    <string name="toggle_password_visibility">显示或隐藏密码</string>
+    <string name="delete">删除</string>
+    <string name="clear_all">清空全部</string>
+    <string name="delete_password_confirm_title">删除这条记录？</string>
+    <string name="delete_password_confirm_msg">该密码记录将从本地数据库中永久删除。</string>
+    <string name="clear_all_confirm_title">清空全部记录？</string>
+    <string name="clear_all_confirm_msg">所有已保存的密码记录都将从本地数据库中永久删除。</string>
+    <string name="history_cleared">已清空全部密码记录</string>
+    <string name="about">关于</string>
+    <string name="privacy_policy">隐私政策</string>
+    <string name="report_issue">报告问题</string>
+    <string name="support">支持</string>
+    <string name="view_on_github">在 GitHub 上查看</string>
+    <string name="third_party_licenses">第三方许可证</string>
+
+    <!--#########################################################################################-->
+
+    <!--Custom warnings-->
+    <string name="worst_pass_warning">密码太简单，很容易猜出来。</string>
+    <string name="weak_pass_warning">密码容易被破解。</string>
+    <string name="medium_pass_warning">密码还可以更强。</string>
+
+    <!--#########################################################################################-->
+
+    <!--Bottom sheet-->
+    <string name="cancel">取消</string>
+    <string name="dismiss">关闭</string>
+    <string name="not_now">稍后再说</string>
+    <string name="done">已完成</string>
+    <string name="proceed">继续</string>
+
+    <!--Developer verification warning-->
+    <string name="dev_verf_warn_desc">Google 已宣布，从 2026/2027 年开始，所有在经过认证的安卓设备上运行的应用都将要求开发者直接向其提交个人身份信息详情。\n\n由于此应用的开发者不同意此项要求，因此该应用<b>在此时间点后</b>可能无法在经认证的安卓设备上运行。</string>
+    <string name="solutions">解决方案</string>
+    <string name="do_not_show_again">不再显示</string>
+
+    <!--Test multiple passwords-->
+    <string name="test_multi_pwds">测试多个密码</string>
+    <string name="add">添加</string>
+    <string name="select_file">选择文件</string>
+
+    <!--Add multiple passwords-->
+    <string name="add_multi_pwds">添加多个密码</string>
+
+    <!--Theme-->
+    <string name="follow_system">跟随系统</string>
+    <string name="light">明亮</string>
+    <string name="dark">黑暗</string>
+
+    <!--#########################################################################################-->
+
+    <!--Snackbars-->
+    <string name="export_success">已成功导出</string>
+    <string name="export_fail">导出失败</string>
+    <string name="no_browsers">此设备未安装浏览器</string>
+    <string name="copied_to_clipboard">已复制到剪贴板</string>
+
+    <!--#########################################################################################-->
+
+    <!--Quick settings tile-->
+    <string name="app_in_use">使用中的 IYPS</string>
+
+</resources>

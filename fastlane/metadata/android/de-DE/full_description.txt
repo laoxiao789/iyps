@@ -1,0 +1,10 @@
+Eine App zur Bewertung der Passwortstärke, die die Robustheit Ihres Passworts beurteilt und bewertet, die Knackzeit schätzt und hilfreiche Warnungen und Vorschläge für stärkere Passwörter liefert.
+
+Merkmale:
+
+- Voll offene Quelle
+- Material design 3 & Material You
+- Völlig offline
+- Unterstützt sowohl das licht als auch das dunkle thema 
+- Keine werbung
+- Keine sammlung personenbezogener daten

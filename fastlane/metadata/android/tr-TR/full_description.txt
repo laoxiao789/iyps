@@ -1,0 +1,10 @@
+Parolanızın sağlamlığını değerlendiren ve derecelendiren, kırılma süresini tahmin eden ve daha güçlü parolalar için yararlı uyarılar ve öneriler sunan bir parola gücü uygulaması.
+
+Özellikler
+
+- Tamamen açık kaynak
+- Material design 3 & Material You
+- Tamamen çevrimdışı
+- Hem açık hem de koyu temayı destekler
+- Reklam yok
+- Kişisel veri toplama yok
